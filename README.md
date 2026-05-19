@@ -1,4 +1,4 @@
-# 📄 report_gen_auto
+# report_gen_auto
 
 > **Automated IVA Report Generation** — from raw vulnerability data to polished client-ready reports, no copy-paste required.
 
@@ -12,7 +12,7 @@
 ```
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL_v3-blue?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue?style=flat-square)]()
 
@@ -23,6 +23,7 @@
 This repo automates the generation of **Internal Vulnerability Assessment (IVA) reports** — taking structured vulnerability data as input and producing formatted, client-ready `.docx` reports. No more manually copy-pasting CVEs into Word. No more formatting hell.
 
 The toolkit handles:
+
 - 🔍 Vulnerability data ingestion & normalization
 - 📊 Diff-ing vulnerability states across scan cycles
 - 📝 Single and multi-target report generation
@@ -205,4 +206,13 @@ client_data/
 
 ## 📄 License
 
-MIT — do whatever, just don't blame me if your reports look bad.
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPLv3)**.
+
+This means:
+
+- ✅ Free to use, modify, and distribute
+- ✅ Modifications must also be open-sourced under AGPLv3
+- ✅ If you run this as a **network service** (e.g. wrap it in an API), you must still release your source — the SaaS loophole is closed
+- ❌ Cannot be sublicensed under a proprietary license
+
+See [`LICENSE`](LICENSE) for the full text, or read the human-friendly summary at [tldrlegal.com](https://www.tldrlegal.com/license/gnu-affero-general-public-license-v3-agpl-3-0).
