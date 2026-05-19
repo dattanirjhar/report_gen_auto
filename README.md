@@ -1,4 +1,4 @@
-# 📄 report_gen_auto
+# report_gen_auto
 
 > **Automated IVA Report Generation** — from raw vulnerability data to polished client-ready reports, no copy-paste required.
 
